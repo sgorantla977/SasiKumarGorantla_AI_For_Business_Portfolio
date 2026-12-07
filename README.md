@@ -36,4 +36,4 @@ I used Generative AI as a learning and troubleshooting resource throughout these
 
 ### Link to the Project Notebooks<br>
 
-[AI For Business Project Portfolio on Google Drive]([https://drive.google.com/drive/folders/1zW17g1eiChKA0gl6Cl4ISquFgOkac3zc?usp=drive_link])<br>
+[AI For Business Project Portfolio on Google Drive](https://drive.google.com/drive/folders/1zW17g1eiChKA0gl6Cl4ISquFgOkac3zc?usp=drive_link)<br>
