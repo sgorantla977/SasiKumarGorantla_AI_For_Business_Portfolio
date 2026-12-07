@@ -32,4 +32,4 @@ Project 7 Chapter 16: Natural Language Processing<br>
 
 ### Link to the Project Notebooks<br>
 
-[AI For Business Project Portfolio on Google Drive]([https://drive.google.com/drive/folders/1zW17g1eiChKA0gl6Cl4ISquFgOkac3zc?usp=drive_link]<br>
+[AI For Business Project Portfolio on Google Drive]([https://drive.google.com/drive/folders/1zW17g1eiChKA0gl6Cl4ISquFgOkac3zc?usp=drive_link])<br>
