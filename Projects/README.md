@@ -20,15 +20,15 @@ I used Generative AI as a learning and troubleshooting resource throughout these
 
 ### Projects Completed in This Course<br>
 
-[Project 1 – Chapter 1: Machine Learning Review](projects/Project 1 Chapter 1_Machine Learning Review.ipynb)<br>
+[Project 1 – Chapter 1: Machine Learning Review](Projects/Project_1_Chapter_1_Machine_Learning_Review.ipynb)<br>
 
-[Project 2 – Chapter 3: Classification](projects/Project 2 Chapter 3_Classification.ipynb)<br>
+[Project 2 – Chapter 3: Classification](Projects/Project 2 Chapter 3_Classification.ipynb)<br>
 
-[Project 3 – Chapter 5: Support Vector Machines](projects/Project 3 Chapter 5_Support Vector Machines.ipynb)<br>
+[Project 3 – Chapter 5: Support Vector Machines](Projects/Project 3 Chapter 5_Support Vector Machines.ipynb)<br>
 
-[Project 4 – Chapter 6: Decision Trees](projects/Project 4 Chapter 6_Decision Trees.ipynb)<br>
+[Project 4 – Chapter 6: Decision Trees](Projects/Project 4 Chapter 6_Decision Trees.ipynb)<br>
 
-[Project 5 – Chapter 8: Dimensionality Reduction](projects/Project 5 Chapter 8_Dimensionality Reduction.ipynb)<br>
+[Project 5 – Chapter 8: Dimensionality Reduction](Projects/Project 5 Chapter 8_Dimensionality Reduction.ipynb)<br>
 
 [Project 6 – Chapter 10: Artificial Neural Networks](Projects/Project 6 Chapter 10_Artificial Neural Networks.ipynb)<br>
 
