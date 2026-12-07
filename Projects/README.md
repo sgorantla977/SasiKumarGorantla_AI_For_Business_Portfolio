@@ -22,17 +22,17 @@ I used Generative AI as a learning and troubleshooting resource throughout these
 
 [Project 1 – Chapter 1: Machine Learning Review](https://github.com/sgorantla977/SasiKumarGorantla_AI_For_Business_Portfolio/blob/main/Projects/Project%201%20Chapter%201_%20Machine%20Learning%20Review.ipynb)<br>
 
-[Project 2 – Chapter 3: Classification](Projects/Project 2 Chapter 3_Classification.ipynb)<br>
+[Project 2 – Chapter 3: Classification](https://github.com/sgorantla977/SasiKumarGorantla_AI_For_Business_Portfolio/blob/main/Projects/Project%201%20Chapter%201_%20Machine%20Learning%20Review.ipynb)<br>
 
-[Project 3 – Chapter 5: Support Vector Machines](Projects/Project 3 Chapter 5_Support Vector Machines.ipynb)<br>
+[Project 3 – Chapter 5: Support Vector Machines](https://github.com/sgorantla977/SasiKumarGorantla_AI_For_Business_Portfolio/blob/main/Projects/Project%203%20Chapter%205_%20Support%20Vector%20Machines.ipynb)<br>
 
-[Project 4 – Chapter 6: Decision Trees](Projects/Project 4 Chapter 6_Decision Trees.ipynb)<br>
+[Project 4 – Chapter 6: Decision Trees](https://github.com/sgorantla977/SasiKumarGorantla_AI_For_Business_Portfolio/blob/main/Projects/Project%204%20Chapter%206_%20Decision%20Trees.ipynb)<br>
 
-[Project 5 – Chapter 8: Dimensionality Reduction](Projects/Project 5 Chapter 8_Dimensionality Reduction.ipynb)<br>
+[Project 5 – Chapter 8: Dimensionality Reduction](https://github.com/sgorantla977/SasiKumarGorantla_AI_For_Business_Portfolio/blob/main/Projects/Project%205%20Chapter%208_%20Dimensionality%20Reduction.ipynb)<br>
 
-[Project 6 – Chapter 10: Artificial Neural Networks](Projects/Project 6 Chapter 10_Artificial Neural Networks.ipynb)<br>
+[Project 6 – Chapter 10: Artificial Neural Networks](https://github.com/sgorantla977/SasiKumarGorantla_AI_For_Business_Portfolio/blob/main/Projects/Project%206%20Chapter%2010_%20Artificial%20Neural%20Networks.ipynb)<br>
 
-[Project 7 – Chapter 16: Natural Language Processing](Projects/Project 7 Chapter 16_Natural Language Processing.ipynb)<br>
+[Project 7 – Chapter 16: Natural Language Processing](https://github.com/sgorantla977/SasiKumarGorantla_AI_For_Business_Portfolio/blob/main/Projects/Project%207%20Chapter%2016_%20Natural%20Language%20Processing.ipynb)<br>
 
 ### Link to the Project Notebooks<br>
 
