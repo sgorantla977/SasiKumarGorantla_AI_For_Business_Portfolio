@@ -20,7 +20,7 @@ I used Generative AI as a learning and troubleshooting resource throughout these
 
 ### Projects Completed in This Course<br>
 
-[Project 1 – Chapter 1: Machine Learning Review](Projects/Project_1_Chapter_1_Machine_Learning_Review.ipynb)<br>
+[Project 1 – Chapter 1: Machine Learning Review]([Projects/Project_1_Chapter_1_Machine_Learning_Review.ipynb](https://github.com/sgorantla977/SasiKumarGorantla_AI_For_Business_Portfolio/blob/main/Projects/Project%201%20Chapter%201_%20Machine%20Learning%20Review.ipynb))<br>
 
 [Project 2 – Chapter 3: Classification](Projects/Project 2 Chapter 3_Classification.ipynb)<br>
 
