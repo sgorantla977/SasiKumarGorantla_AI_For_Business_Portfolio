@@ -20,19 +20,19 @@ I used Generative AI as a learning and troubleshooting resource throughout these
 
 ### Projects Completed in This Course<br>
 
-[Project 1 – Chapter 1: Machine Learning Review](projects/Project_1_Machine_Learning_Review.docx)<br>
+[Project 1 – Chapter 1: Machine Learning Review](Projects/Project_1_Machine_Learning_Review.docx)<br>
 
-[Project 2 – Chapter 3: Classification](projects/Project_2_Classification.ipynb)<br>
+[Project 2 – Chapter 3: Classification](Projects/Project_2_Classification.ipynb)<br>
 
-[Project 3 – Chapter 5: Support Vector Machines](projects/Project_3_Support_Vector_Machines.ipynb)<br>
+[Project 3 – Chapter 5: Support Vector Machines](Projects/Project_3_Support_Vector_Machines.ipynb)<br>
 
-[Project 4 – Chapter 6: Decision Trees](projects/Project_4_Decision_Trees.ipynb)<br>
+[Project 4 – Chapter 6: Decision Trees](Projects/Project_4_Decision_Trees.ipynb)<br>
 
-[Project 5 – Chapter 8: Dimensionality Reduction](projects/Project_5_Dimensionality_Reduction.ipynb)<br>
+[Project 5 – Chapter 8: Dimensionality Reduction](Projects/Project_5_Dimensionality_Reduction.ipynb)<br>
 
-[Project 6 – Chapter 10: Artificial Neural Networks](projects/Project_6_Artificial_Neural_Networks.ipynb)<br>
+[Project 6 – Chapter 10: Artificial Neural Networks](Projects/Project_6_Artificial_Neural_Networks.ipynb)<br>
 
-[Project 7 – Chapter 16: Natural Language Processing](projects/Project_7_Natural_Language_Processing.ipynb)<br>
+[Project 7 – Chapter 16: Natural Language Processing](Projects/Project_7_Natural_Language_Processing.ipynb)<br>
 
 ### Link to the Project Notebooks<br>
 
